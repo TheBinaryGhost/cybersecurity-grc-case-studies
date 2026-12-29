@@ -16,13 +16,11 @@ typechain-types/
 *.pem
 *.key
 
-# Raw forensic / binary archives (never commit)
+# Oversized raw forensic disk images (GitHub 100 MB limit) & DBs
 *.vhd
 *.vmdk
 *.001
 *.dd
-*.pcap
-*.pcapng
 *.db
 *.sqlite
 *.docx

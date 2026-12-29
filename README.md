@@ -21,7 +21,8 @@ A curated portfolio of six cybersecurity governance, risk, compliance (GRC), dig
 
 Each directory contains:
 - `README.md` — Executive brief summarizing scope, methodology, frameworks, key findings, limitations, and prioritized recommendations.
-- `reports/` — Reserved for downloadable PDF executive summaries when published separately.
+- `reports/` — Downloadable PDF executive brief.
+- Supporting technical folders where applicable: `evidence/` (PCAPs, verification logs, tool screenshots), `topology/` (Cisco Packet Tracer `.pkt` + diagram), and `poc/` (Solidity smart contract + simulation scripts).
 - Optional `poc/` — Reference smart-contract & AI-agent simulation code (present in `ai-blockchain-ethics-governance/poc/`).
 
 ---

@@ -50,6 +50,10 @@ Asia-specific adaptations (offshore VASP exposure, stablecoin rails, cross-borde
 
 ---
 
+## Downloadable Report
+
+- [Crypto AML & AI Detection Brief (PDF)](reports/crypto-aml-ai-detection-brief.pdf)
+
 ## Ethics, Limitations & Validation Status
 
 - **Experimental validation status:** *Conceptual / architecture-design brief — no live AML model or proprietary exchange dataset was trained or benchmarked.* Empirical PR-AUC/FPR figures for the proposed seven-stage pipeline are not yet measured.

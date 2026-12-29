@@ -53,4 +53,8 @@ A governance blueprint for operating a supervised **Cyber Clinic / Community Sec
 - **Responsible Disclosure:** Coordinated vulnerability reporting without exploitation or public panic
 - **Security vs. Usability/Cost:** Balancing control strength against resource constraints and stakeholder trust
 
+## Downloadable Report
+
+- [Managed Cyber Clinic Governance Brief (PDF)](reports/cyber-clinic-governance-brief.pdf)
+
 *Note: Quantitative staffing budgets, SLA targets, and KPI baselines are outside the scope of this operating-model brief.*

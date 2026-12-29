@@ -1,0 +1,46 @@
+Created By Exterro® FTK® Imager 4.7.3.81 
+
+Case Information: 
+Acquired using: ADI4.7.3.81
+Case Number: 001
+Evidence Number: 0011
+Unique description: Image of Suspect Drive for Investigation.
+Examiner: [Redacted]
+Notes: DFIR Examiner
+
+--------------------------------------------------------------
+
+Information for <evidence-vault>/system11_image1:
+
+Physical Evidentiary Item (Source) Information:
+[Device Info]
+ Source Type: Physical
+[Drive Geometry]
+ Cylinders: 25
+ Tracks per Cylinder: 255
+ Sectors per Track: 63
+ Bytes per Sector: 512
+ Sector Count: 409,600
+[Physical Drive Information]
+ Drive Model: Microsoft Virtual Disk
+ Drive Interface Type: SCSI
+ Removable drive: False
+ Source data size: 200 MB
+ Sector count:    409600
+[Computed Hashes]
+ MD5 checksum:    b7cd30cae2db37bd138ff688476fca7f
+ SHA1 checksum:   8854c17c7e9356c081c7fcdb274142e67b033c35
+
+Image Information:
+ Acquisition started:   Sun Nov  9 17:13:20 2025
+ Acquisition finished:  Sun Nov  9 17:13:23 2025
+ Segment list:
+  <evidence-vault>/system11_image1.001
+ COMPUTED HASH :  b7cd30cae2db37bd138ff688476fca7f
+ COMPUTED HASH :  8854c17c7e9356c081c7fcdb274142e67b033c35
+
+Image Verification Results:
+ Verification started:  Sun Nov  9 17:13:24 2025
+ Verification finished: Sun Nov  9 17:13:25 2025
+ MD5 checksum:    b7cd30cae2db37bd138ff688476fca7f : verified
+ SHA1 checksum:   8854c17c7e9356c081c7fcdb274142e67b033c35 : verified

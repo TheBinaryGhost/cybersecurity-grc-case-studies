@@ -52,6 +52,10 @@ Following a simulated ransomware incident causing operational disruption and sen
 
 ---
 
+## Downloadable Report
+
+- [ISO 27001 Risk Management Brief (PDF)](reports/iso27001-risk-management-brief.pdf)
+
 ## Scope Notes
 
 - Risk evaluation uses qualitative **High / Medium / Low** priority tiers; quantitative likelihood × impact scoring and Annualized Loss Expectancy (ALE) estimates are outside the scope of this brief.

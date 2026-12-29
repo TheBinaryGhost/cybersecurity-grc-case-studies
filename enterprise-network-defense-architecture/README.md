@@ -39,9 +39,17 @@ Four functional and security verification suites were executed in the simulated 
 
 ---
 
+## Artifacts & Downloadable Report
+
+- **Executive Brief (PDF):** [reports/enterprise-network-defense-brief.pdf](reports/enterprise-network-defense-brief.pdf)
+- **Packet Tracer Topology:** [topology/enterprise-network-topology.pkt](topology/enterprise-network-topology.pkt) (219 KB)
+- **Wireless Verification Screenshot:** [topology/wireless-client-verification.png](topology/wireless-client-verification.png)
+
+![Enterprise Network Topology](topology/network-topology.png)
+
 ## Hardening Observations & Next Steps
 
 - **Protocol Modernization:** Replace legacy plaintext **FTP** (present in the baseline topology) with **SFTP/FTPS**, migrate management off insecure SNMP versions to **SNMPv3**, and enforce **802.1X / WPA3-Enterprise** on enterprise WLANs.
 - **IDS/IPS & SIEM Integration:** Move from architectural evaluation to live inline IPS, NetFlow export, and centralized SIEM correlation rules.
 - **VPN & MFA:** Require IPsec/TLS remote-access VPN backed by MFA for administrative and remote access to internal zones.
-- **Topology Artifacts:** Detailed VLAN/IP addressing tables, simulator `.pkt` files, and device credentials are intentionally omitted from this public brief.
+- **Credentials:** Device CLI passwords and lab-specific credentials are excluded; open `topology/enterprise-network-topology.pkt` in Cisco Packet Tracer to inspect the full topology and configuration.

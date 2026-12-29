@@ -43,6 +43,10 @@ Includes a clean, sanitized Hardhat + Solidity + Ethers.js prototype located und
 
 ---
 
+## Downloadable Report
+
+- [AI & Blockchain Ethics Governance Brief (PDF)](reports/ai-blockchain-ethics-governance-brief.pdf)
+
 ## Future Governance & Research Directions
 
 - Explainable AI (XAI) attestation attached to off-chain inference hashes

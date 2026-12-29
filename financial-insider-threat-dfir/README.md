@@ -59,7 +59,14 @@ An internal monitoring alert at a financial institution flagged abnormal after-h
 
 ---
 
+## Artifacts & Downloadable Report
+
+- **Executive Brief (PDF):** [reports/financial-insider-threat-dfir-brief.pdf](reports/financial-insider-threat-dfir-brief.pdf)
+- **Evidence Folder:** [evidence/](evidence/README.md) — includes `System11_Network_Traffic.pcap` (173 KB), `traffic.pcapng` (187 KB), sanitized FTK Imager `acquisition-log.txt`, and 5 Autopsy/Wireshark screenshots.
+
+![Autopsy deleted spreadsheets recovered](evidence/screenshots/02-autopsy-deleted-files-recovered.png)
+![Wireshark outbound encrypted packet burst](evidence/screenshots/05-wireshark-exfil-burst.png)
+
 ## Scope & Evidence Handling Notes
 
-- Exact full SHA-256 / MD5 digest strings and raw byte totals of recovered files are omitted from this summary brief.
-- Raw binary forensic disk images (`*.vhd`, `*.001`), PCAP captures, and SQLite case databases are excluded from version control.
+- Oversized `200 MB` disk images (`system11_image1.001`, `Employ11.vhd`) exceed GitHub's 100 MB per-file limit and are retained offline; verified MD5/SHA-1 digests are preserved in [`evidence/acquisition-log.txt`](evidence/acquisition-log.txt).
