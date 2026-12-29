@@ -33,9 +33,9 @@ An internal monitoring alert at a financial institution flagged abnormal after-h
 - **Hardware Write Blocker** — Read-only protection of suspect storage media (`System11`) during acquisition
 - **FTK Imager** — Bit-for-bit forensic disk imaging (`system11_image1`) with MD5/SHA-1/SHA-256 verification
 - **Autopsy (The Sleuth Kit)** — Ingest analysis, system artifact inspection, deleted-file recovery, and export
-- **Wireshark** — Packet-level network forensics on captured traffic between internal lab hosts (`192.168.1.34` ↔ `192.168.1.35`)
+- **Wireshark** — Packet-level network forensics on captured traffic between isolated internal hosts (`192.168.1.34` ↔ `192.168.1.35`)
 
-### Key Artifact Findings (Documented Strictly from Source Report)
+### Key Artifact Findings
 
 | Evidence Layer | Filter / Method | Observed Finding |
 | --- | --- | --- |
@@ -59,8 +59,7 @@ An internal monitoring alert at a financial institution flagged abnormal after-h
 
 ---
 
-## Artifacts Excluded / Not Reported
+## Scope & Evidence Handling Notes
 
-- Exact SHA-256 / MD5 digest strings and exact byte totals of recovered files: **Not reported in source artifact** (present only inside screenshots/external binary images).
-- Binary forensic disk images (`*.vhd`, `*.001`), PCAPs, and `autopsy.db` were intentionally excluded from this repository.
-- Raw DOCX omitted from `reports/` (contained local absolute path and personal email metadata).
+- Exact full SHA-256 / MD5 digest strings and raw byte totals of recovered files are omitted from this summary brief.
+- Raw binary forensic disk images (`*.vhd`, `*.001`), PCAP captures, and SQLite case databases are excluded from version control.

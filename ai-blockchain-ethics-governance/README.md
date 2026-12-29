@@ -39,7 +39,7 @@ Includes a clean, sanitized Hardhat + Solidity + Ethers.js prototype located und
 - [`poc/scripts/authorizeAI.js`](poc/scripts/authorizeAI.js) — Owner authorization script.
 - [`poc/ai_agent_simulation.js`](poc/ai_agent_simulation.js) — Simulated transaction stream triggering on-chain alerts using env-configured keys (no hardcoded secrets; see [`poc/.env.example`](poc/.env.example)).
 
-*Note on PoC maturity:* `poc/` is a **conceptual demonstration prototype** using a simple boolean `flagged` field—it does not implement a live ML model, oracle signature verification, contract audit, or rate-limiting. Live deployment gas benchmarks and security audit results are **Not reported in source artifact**.
+*Note on PoC maturity:* `poc/` is a **conceptual demonstration** using a simple boolean `flagged` field—it does not implement a live ML model, oracle signature verification, smart-contract security audit, or rate-limiting. Live deployment gas benchmarks and audit results are outside the scope of this PoC.
 
 ---
 
@@ -50,4 +50,4 @@ Includes a clean, sanitized Hardhat + Solidity + Ethers.js prototype located und
 - Cross-chain interoperability governance and security controls
 - Energy-efficient AI algorithms tailored to sustainable consensus mechanisms
 
-*Source notes: Synthesized from Parts 1 and 2 of the research project. Survey sample statistics/transcripts containing personal data are omitted; raw DOCX files excluded from `reports/`.*
+*Note: This brief summarizes architectural, ethical, and governance findings only; no personal or survey-respondent data is included.*

@@ -1,13 +1,13 @@
 # Enterprise Network Defense Architecture Case Study
 
-**Domain:** Network Security Engineering, Campus Segmentation, Security Testing  
+**Domain:** Network Security Engineering, Enterprise Network Segmentation, Security Testing  
 **Frameworks & Concepts:** CIA Triad, Defense-in-Depth, Zero Trust principles, VLAN/ACL Segmentation, OSPF, NAT, WLAN Controller Security, Cryptography
 
 ---
 
 ## Executive Summary
 
-Following unauthorized data incidents impacting institutional records and research assets, this engagement defines a defense-in-depth enterprise/campus network architecture, hardened device configurations, and a structured validation test plan (for the simulated Nobel College environment).
+Following unauthorized data incidents impacting corporate records and proprietary assets, this engagement defines a defense-in-depth enterprise network architecture, hardened device configurations, and a structured validation test plan.
 
 ---
 
@@ -20,7 +20,7 @@ Following unauthorized data incidents impacting institutional records and resear
 | **Layer-2 Hardening** | **BPDU Guard** (DMZ, MLSW1, distribution switches), switch authentication | Mitigate rogue-switch / STP topology attacks and unauthorized CLI access |
 | **DMZ & Core Services** | Dedicated DMZ hosting Web, Email, DNS, FTP, and DHCP servers | Separate public-facing services from internal sensitive networks |
 | **Access Control** | Firewall ACLs, FTP user accounts, departmental WLAN policies | Least-privilege traffic filtering between zones and user tiers |
-| **Wireless Security** | Centralized Wireless LAN Controller (WLC) with per-department WLANs | Consistent credentialed access and segmentation across campus APs |
+| **Wireless Security** | Centralized Wireless LAN Controller (WLC) with per-department WLANs | Consistent credentialed access and segmentation across enterprise APs |
 | **Detection & Monitoring** | IDS/IPS concepts, SIEM, Network Monitoring, Endpoint Protection | Real-time alerting, visibility, and centralized audit correlation |
 | **Cryptography & Remote Access** | SSL/TLS, HTTPS, SSH, IPsec VPN, Symmetric/Asymmetric Encryption, Hashing | Protect confidentiality and integrity in transit and at rest |
 
@@ -41,7 +41,7 @@ Four functional and security verification suites were executed in the simulated 
 
 ## Hardening Observations & Next Steps
 
-- **Protocol Modernization:** Replace legacy plaintext **FTP** (documented in the lab topology) with **SFTP/FTPS**, migrate management off insecure SNMP versions to **SNMPv3**, and enforce **802.1X / WPA3-Enterprise** on campus WLANs.
+- **Protocol Modernization:** Replace legacy plaintext **FTP** (present in the baseline topology) with **SFTP/FTPS**, migrate management off insecure SNMP versions to **SNMPv3**, and enforce **802.1X / WPA3-Enterprise** on enterprise WLANs.
 - **IDS/IPS & SIEM Integration:** Move from architectural evaluation to live inline IPS, NetFlow export, and centralized SIEM correlation rules.
-- **VPN & MFA:** Require IPsec/TLS remote-access VPN backed by MFA for administrative and off-campus access to internal zones.
-- **IP Tables & Pass-Through Screenshots:** Exact VLAN IDs/IPs, simulator `.pkt` topology files, and lab CLI passwords are **Not included** in this brief; raw DOCX omitted from `reports/`.
+- **VPN & MFA:** Require IPsec/TLS remote-access VPN backed by MFA for administrative and remote access to internal zones.
+- **Topology Artifacts:** Detailed VLAN/IP addressing tables, simulator `.pkt` files, and device credentials are intentionally omitted from this public brief.

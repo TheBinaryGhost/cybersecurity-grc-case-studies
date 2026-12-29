@@ -1,4 +1,4 @@
-# University Cyber Clinic Governance Program
+# Managed Cyber Clinic & Advisory Governance Program
 
 **Domain:** Security Governance, Operating Model Design, Incident Response  
 **Frameworks & Statutes:** NIST SP 800-61r2, NCSC Incident Management, UK GDPR, Data Protection Act 2018, Computer Misuse Act 1990, (ISC)² Code of Ethics
@@ -7,24 +7,24 @@
 
 ## Executive Summary
 
-A governance blueprint for establishing a supervised **Cyber Clinic** serving internal stakeholders (students, academic staff) and external beneficiaries (individuals, SMEs), paired with a structured **pre-attack prevention** and **post-attack incident response** operating model.
+A governance blueprint for operating a supervised **Cyber Clinic / Community Security Advisory Program** serving internal teams, individual users, and local SMEs—paired with a structured **pre-attack prevention** and **post-attack incident response** operating model.
 
 ---
 
 ## Operating Model & Service Catalog
 
-| Stakeholder Group | In-Scope Clinic Services |
+| Stakeholder Group | In-Scope Advisory Services |
 | --- | --- |
-| **Learners / Analysts** | Supervised vulnerability & incident triage, applied industry-aligned workflows |
-| **Institutional Staff** | Phishing, password hygiene, data protection training, research-data hardening guidance |
+| **Junior Analysts** | Supervised vulnerability & incident triage following standardized SOC workflows |
+| **Internal Staff & Teams** | Phishing, password hygiene, data protection training, sensitive-data hardening guidance |
 | **Individuals** | Guidance on passwords, MFA, fraud prevention, account recovery support |
-| **SMEs / Local Organizations** | Basic vulnerability scanning, security testing, system hardening advice, IR/recovery playbooks |
+| **SMEs / Local Organizations** | Baseline vulnerability scanning, security testing, system hardening advice, IR/recovery playbooks |
 
 ### Core Governance & Liability Risks
 
 | Risk Area | Operational Impact | Mandatory Control |
 | --- | --- | --- |
-| Confidentiality & Data Leaks | Exposure of client/SME records or student data | Strict RBAC, least privilege, encryption, NDAs / confidentiality agreements, UK GDPR compliance |
+| Confidentiality & Data Leaks | Exposure of client, SME, or employee personal records | Strict RBAC, least privilege, encryption, NDAs / confidentiality agreements, UK GDPR compliance |
 | Quality of Advice | Inaccurate or incomplete remediation guidance | Qualified specialist supervision, SOPs, peer validation, structured training |
 | Legal Liability | Unauthorized testing or regulatory breach | Explicit written consent, defined scope of service, acceptable-use policy, Computer Misuse Act 1990 compliance |
 | Resource / Scalability Limits | Overload degrading supervision quality | Realistic intake caps, funding/infrastructure planning, continuous review |
@@ -53,4 +53,4 @@ A governance blueprint for establishing a supervised **Cyber Clinic** serving in
 - **Responsible Disclosure:** Coordinated vulnerability reporting without exploitation or public panic
 - **Security vs. Usability/Cost:** Balancing control strength against resource constraints and stakeholder trust
 
-*Note: Quantitative clinic staffing budgets, SLA targets, and KPI metrics are **Not reported in source artifact**. Raw DOCX omitted from `reports/`.*
+*Note: Quantitative staffing budgets, SLA targets, and KPI baselines are outside the scope of this operating-model brief.*

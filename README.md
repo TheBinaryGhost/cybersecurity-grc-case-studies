@@ -8,11 +8,11 @@ A curated portfolio of six cybersecurity governance, risk, compliance (GRC), dig
 
 | Case Study | Domain | Frameworks & Standards | Key Deliverable |
 | --- | --- | --- | --- |
-| [ISO 27001 Risk Management Case Study](iso27001-risk-management-case-study/) | GRC & Resilience | ISO/IEC 27001, ISO/IEC 27005, ISO 31000, UK GDPR | Post-ransomware risk register, control treatment, audit & DR roadmap for Stamford College |
-| [Cyber Clinic Governance Program](cyber-clinic-governance-program/) | Security Governance & IR | NIST SP 800-61r2, UK GDPR, DPA 2018, CMA 1990, (ISC)² Ethics | Operating model, liability controls, and pre-/post-attack IR playbook |
+| [ISO 27001 Risk Management Case Study](iso27001-risk-management-case-study/) | GRC & Resilience | ISO/IEC 27001, ISO/IEC 27005, ISO 31000, UK GDPR | Post-ransomware risk register, control treatment, audit & DR roadmap for a mid-sized enterprise |
+| [Managed Cyber Clinic Governance Program](cyber-clinic-governance-program/) | Security Governance & IR | NIST SP 800-61r2, UK GDPR, DPA 2018, CMA 1990, (ISC)² Ethics | Operating model, liability controls, and pre-/post-attack IR playbook |
 | [Financial Insider Threat DFIR](financial-insider-threat-dfir/) | Digital Forensics & IR | NIST SP 800-86, DFRWS, ACPO, ISO/IEC 27037:2012, DPA 2018 | End-to-end disk + network forensic examination (FTK Imager, Autopsy, Wireshark) |
 | [Crypto AML & AI Detection Research](crypto-aml-ai-detection-research/) | FinCrime & AI Security | FATF Rec. 15, APG, UNODC, ESRC Ethics, BCS Code | 7-stage Asia-contextualized graph + temporal AI AML detection framework |
-| [Enterprise Network Defense Architecture](enterprise-network-defense-architecture/) | Network Security | CIA Triad, Defense-in-Depth, Zero Trust concepts, OSPF/VLAN/ACL | Multi-layer campus network security design, segmentation, and test plan |
+| [Enterprise Network Defense Architecture](enterprise-network-defense-architecture/) | Network Security | CIA Triad, Defense-in-Depth, Zero Trust concepts, OSPF/VLAN/ACL | Multi-layer enterprise network security design, segmentation, and test plan |
 | [AI & Blockchain Ethics Governance](ai-blockchain-ethics-governance/) | AI & Emerging Tech GRC | Thematic Analysis, Responsible AI, Explainability, Privacy | Governance & accountability gap analysis + Solidity/JS fraud-alert PoC |
 
 ---
@@ -20,8 +20,8 @@ A curated portfolio of six cybersecurity governance, risk, compliance (GRC), dig
 ## How Each Case Study Is Organized
 
 Each directory contains:
-- `README.md` — Sanitized, executive-ready brief summarizing scope, methodology, frameworks, evidence/findings, limitations, and prioritized recommendations.
-- `reports/` — Reserved for manually redacted PDFs if published separately. Raw academic DOCX/DOC source documents were **omitted** to prevent publishing cover sheets, institutional emails, personal details, or local file paths.
+- `README.md` — Executive brief summarizing scope, methodology, frameworks, key findings, limitations, and prioritized recommendations.
+- `reports/` — Reserved for downloadable PDF executive summaries when published separately.
 - Optional `poc/` — Reference smart-contract & AI-agent simulation code (present in `ai-blockchain-ethics-governance/poc/`).
 
 ---

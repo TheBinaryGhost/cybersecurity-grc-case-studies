@@ -3,8 +3,6 @@
 **Domain:** Financial Crime Compliance (AML/CFT), Graph ML & Blockchain Analytics  
 **Regulatory & Ethics Frameworks:** FATF Recommendation 15 & Red-Flag Indicators, APG Typologies, UNODC East/Southeast Asia Threat Reports, ESRC Research Ethics Framework, UK GDPR / DPA 2018, BCS Code of Conduct
 
-*Note on source artifacts:* Synthesized from **both** the research plan (`.docx`) and the full 3,190-word research paper (legacy `.doc` parsed cleanly via macOS `textutil`). Cover sheets and academic identifiers were stripped.
-
 ---
 
 ## Executive Summary
@@ -54,6 +52,6 @@ Asia-specific adaptations (offshore VASP exposure, stablecoin rails, cross-borde
 
 ## Ethics, Limitations & Validation Status
 
-- **Experimental implementation status:** *Conceptual / design-oriented research — no live AML model or proprietary exchange dataset was trained or tested.* Empirical PR-AUC/FPR figures for the proposed framework are **Not reported in source artifact**.
+- **Experimental validation status:** *Conceptual / architecture-design brief — no live AML model or proprietary exchange dataset was trained or benchmarked.* Empirical PR-AUC/FPR figures for the proposed seven-stage pipeline are not yet measured.
 - **Privacy & De-biasing:** Secondary literature only; no deanonymization of private individuals; mandatory human-in-the-loop review before flagging accounts to mitigate false positives and financial exclusion.
 - **Privacy coins & encrypted off-chain channels:** Explicitly noted as out-of-scope blind spots for public-ledger analytics.
