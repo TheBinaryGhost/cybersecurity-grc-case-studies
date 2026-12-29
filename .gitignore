@@ -1,0 +1,29 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+
+# Node / Hardhat PoC artifacts
+node_modules/
+artifacts/
+cache/
+typechain/
+typechain-types/
+
+# Secrets & environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw forensic / binary archives (never commit)
+*.vhd
+*.vmdk
+*.001
+*.dd
+*.pcap
+*.pcapng
+*.db
+*.sqlite
+*.docx
+*.doc

@@ -1,0 +1,23 @@
+{
+  "name": "ai-blockchain-simulation",
+  "version": "1.0.0",
+  "description": "Simulation of AI agent interacting with blockchain smart contract using Hardhat",
+  "main": "scripts/deploy.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "node scripts/deploy.js",
+    "authorize": "node scripts/authorizeAI.js",
+    "simulate": "node ai_agent_simulation.js",
+    "test": "npx hardhat test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.1",
+    "dotenv": "^16.0.3",
+    "ethers": "^6.6.0",
+    "hardhat": "^2.17.0"
+  },
+  "type": "module"
+}
